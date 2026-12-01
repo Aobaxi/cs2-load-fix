@@ -1,0 +1,3 @@
+*.log
+*.whale-bak
+scripts/defender-exclusions.log
